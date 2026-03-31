@@ -1,0 +1,9 @@
+#include <stdio.h>
+int main(){
+    int a,b,c,Max;
+    printf("25331A05E8\n");
+    printf("Enter the number\n ");
+    scanf("%d%d%d",&a,&b,&c);
+    Max=((a>b)&&(a>c))?a:((b>c)?b:c);
+    printf("%d",Max);
+}
